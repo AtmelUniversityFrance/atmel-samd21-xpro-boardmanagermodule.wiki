@@ -1,1 +1,1 @@
-![](https://www.atmel.com/Images/Univ_Prog_Microsite_landing_734x175_041414.jpg)
+![atmel_university_logo](http://www.atmel.com/Images/Univ_Prog_Microsite_landing_734x175_041414.jpg)
