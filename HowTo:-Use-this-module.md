@@ -41,6 +41,12 @@ You should find at the end of the list the Atmel SAMD21 Xplained Pro package. Cl
 
 **4. Getting Started**
 
+First action is to connect your board to computer using the USB Debug port (usually at top right of the board for Xplained Pros).
+Then open Arduino IDE, select your board in Boards Manager and select Atmel EDBG as programmer.
+Finally, burn the bootloader through Tools menu.
+
+You can now either select an example from the ones listed in Examples submenu or create your own sketch/application.
+
 **5. Getting Started with WiFi**
 
 
