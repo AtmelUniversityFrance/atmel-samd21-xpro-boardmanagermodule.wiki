@@ -1,1 +1,1 @@
-![atmel_university_logo](http://www.atmel.com/Images/Univ_Prog_Microsite_landing_734x175_041414.jpg)
+![atmel_university_logo](https://github.com/AtmelUniversityFrance/atmel-samd21-xpro-boardmanagermodule/blob/master/extras/wiki_images/Univ_Prog_Microsite_landing_734x175_041414.jpg)
