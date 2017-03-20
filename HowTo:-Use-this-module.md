@@ -28,7 +28,7 @@ At the moment (February, 2016), the installation of the module has to be done ma
 
 You have to copy the URL (link location) using your Internet Browser and then paste it into the corresponding edit box in Files->Preferences:
 
-![Screenshot of adding package to Arduino IDE](https://github.com/AtmelUniversityFrance/atmel-avr-xmini-boardmanagermodule/blob/master/extras/wiki_images/screenshot_adding_package_to_arduino_ide.png)
+![Screenshot of adding package to Arduino IDE](https://github.com/AtmelUniversityFrance/atmel-samd21-xpro-boardmanagermodule/blob/master/extras/wiki_images/screenshot_adding_package_to_arduino_ide.png)
 
 
 **3. Install Atmel SAMD21 Xplained Pro module via Boards Manager**
