@@ -8,7 +8,7 @@ To learn how to install this module, see [HowTo - Install this module](https://g
 
 Connect a micro USB cable from host computer to the USB Debug port of the kit, as described below:
 
-<img src="https://raw.githubusercontent.com/AtmelUniversityFrance/atmel-samd21-xpro-boardmanagermodule/master/extras/wiki_images/connect_usb_edbg.png" height="30%" width="30%" alt="Screenshot of adding package to Arduino IDE" />
+<img src="https://raw.githubusercontent.com/AtmelUniversityFrance/atmel-samd21-xpro-boardmanagermodule/master/extras/wiki_images/connect_usb_edbg.png" height="30%" width="30%" alt="Connect board to computer" />
 
 **2.2. Burn bootloader**
 
