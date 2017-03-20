@@ -12,5 +12,16 @@ Connect a micro USB cable from host computer to the USB Debug port of the kit, a
 
 **2.2. Burn bootloader**
 
+![Screenshot of burn bootloader](https://github.com/AtmelUniversityFrance/atmel-samd21-xpro-boardmanagermodule/blob/master/extras/wiki_images/burn_bootloader.png)
+
 **2.3. Compile and upload Blink sketch**
 
+Select blink example coming with SAMD21-XPRO package, this will open a new IDE window.
+
+![Screenshot of open blink sketch](https://github.com/AtmelUniversityFrance/atmel-samd21-xpro-boardmanagermodule/blob/master/extras/wiki_images/select_blink_example.png)
+
+Verify and Upload on board the sketch binary. At this point, you should see the board LED blinking.
+
+**3. Moving forward**
+
+You can now either select an example from the ones listed in Examples submenu or create your own sketch/application.
