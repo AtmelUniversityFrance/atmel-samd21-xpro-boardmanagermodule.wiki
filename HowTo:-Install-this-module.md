@@ -12,7 +12,7 @@ Second prerequisite is to own an Atmel Xplained Pro board, ie one of:
 * [SAM D21 Xplained Pro](http://www.atmel.com/tools/ATSAMD21-XPRO.aspx)
 * [SAM R21 Xplained Pro](http://www.atmel.com/tools/ATSAMR21-XPRO.aspx)
 * [SAM W25 Xplained Pro](http://www.atmel.com/tools/atsamw25-xpro.aspx)
-* [WINC1500 Xplained Pro Start Kit](http://www.atmel.com/tools/atwinc1500-xstk.aspx)
+* [WINC1500 Xplained Pro Starter Kit](http://www.atmel.com/tools/atwinc1500-xstk.aspx)
 
 **1.3 Turning your installation to Portable package**
 
