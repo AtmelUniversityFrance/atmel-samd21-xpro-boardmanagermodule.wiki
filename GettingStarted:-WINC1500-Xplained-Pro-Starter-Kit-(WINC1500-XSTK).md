@@ -1,4 +1,4 @@
-This article will cover how to add this board manager module into Arduino IDE v1.6.7 and above.
+This article will cover how to add this board manager module into Arduino IDE v1.8.1 and above.
 
 **1. Prerequisites**
 
