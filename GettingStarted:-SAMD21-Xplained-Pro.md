@@ -22,6 +22,17 @@ Select blink example coming with SAMD21-XPRO package, this will open a new IDE w
 
 Verify and Upload on board the sketch binary. At this point, you should see the board LED blinking.
 
-**3. Moving forward**
+**3. SAMD21 Xplained Pro Arduino variant pinout**
+
+The onboard LED (LED0) can be used via various constants:
+PIN_LED_13, PIN_LED, PIN_LED0, LED_BUILTIN or D2
+
+The onboard push button (SW0) can be used via various constants:
+PIN_BUTTON, PIN_SW0 or D3
+
+![SAMD21 Xplained Pro Arduino variant pinout](https://github.com/AtmelUniversityFrance/atmel-samd21-xpro-boardmanagermodule/blob/master/extras/wiki_images/SAMD21_Xplained_Pro_Arduino_pinout.png)
+
+
+**4. Moving forward**
 
 You can now either select an example from the ones listed in Examples submenu or create your own sketch/application.
