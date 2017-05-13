@@ -36,7 +36,7 @@ This operation can be done through the Boards Manager from Tools menu:
 
 **2. Bring module reference to IDE**
 
-At the moment (February, 2016), the installation of the module has to be done manually by adding the module json URL https://github.com/AtmelUniversityFrance/atmel-samd21-xpro-boardmanagermodule/releases/download/v0.3.0/package_atmel-samd21-xpro-boardmanagermodule_0.3.0_index.json into Arduino IDE preferences. !!! Take care to verify this is the latest available version!!!
+At the moment (February, 2016), the installation of the module has to be done manually by adding the module json URL https://github.com/AtmelUniversityFrance/atmel-samd21-xpro-boardmanagermodule/releases/download/v0.3.0/package_atmel-samd21-xpro-boardmanagermodule_0.3.0_index.json into Arduino IDE preferences. **!!!Take care to verify this is the latest available version!!!**
 
 You have to copy the URL (link location) using your Internet Browser and then paste it into the corresponding edit box in Files->Preferences:
 
